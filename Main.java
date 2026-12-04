@@ -8,7 +8,7 @@ public class Main {
 
         Broker broker = new Broker();
 
-        Producer producer = new Producer(broker);
+        Producer producer = new Producer("producer-1",broker);
 
         while (true) {
 
